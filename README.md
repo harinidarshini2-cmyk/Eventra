@@ -177,8 +177,3 @@ Through Eventra, the project focuses on developing practical knowledge of:
 - Application testing and debugging.
 - Docker-based application deployment.
 
-## 👩‍💻 11. Developer
-
-**Harini Darshini**
-
-B.Tech
